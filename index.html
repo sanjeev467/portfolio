@@ -1,609 +1,258 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <!-- ChatBot Start ---- -->
-    <ai-assist-bot></ai-assist-bot>
 
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/Open-infotech/AiAssistJsLibForWeb@feature/version2.0/src/v2/0.0.12/styles.css"
-    />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Sanjeev Pandey — Full Stack Developer building scalable web applications and enterprise solutions.">
+  <title>Sanjeev Pandey — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
 
-    <script
-      id="helper"
-      src="https://cdn.jsdelivr.net/gh/Open-infotech/AiAssistJsLibForWeb@feature/version2.0/src/v2/0.0.12/bundle.js?key=7506f767a745b8eb099ca78d44bc76d2"
-    ></script>
-
-    <!-- ChatBot End----- -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <ai-assist-bot></ai-assist-bot>
-
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/Open-infotech/AiAssistJsLibForWeb@master/src/v1/6/styles.css"
-    />
-
-    <script
-      id="helper"
-      src="https://cdn.jsdelivr.net/gh/Open-infotech/AiAssistJsLibForWeb@master/src/v1/6/bundle.js?key=39ee646fa3f077dd972dc5fcf4d0d64b"
-    ></script>
-
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-
-    <!-- --------- UNICONS ---------- -->
-    <link
-      rel="stylesheet"
-      href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"
-    />
-
-    <!-- --------- CSS ---------- -->
-    <link rel="stylesheet" href="assets/css/style.css" />
-
-    <!-- --------- FAVICON ---------- -->
-    <link
-      rel="shortcut icon"
-      href="assets/images/roundLogo.png"
-      type="image/x-icon"
-    />
-
-    <title>Portfolio | Sanjeev Pandey</title>
-  </head>
-  <body>
-    <div class="container">
-      <!-- --------------- HEADER --------------- -->
-      <nav id="header">
-        <div class="nav-logo">
-          <img
-            id="navLogo"
-            src="./assets/images/logowebsite-removebg.png"
-            alt=""
-          />
-          <!-- <span>.</span> -->
-        </div>
-        <div class="nav-menu" id="myNavMenu">
-          <ul class="nav_menu_list">
-            <li class="nav_list">
-              <a href="#home" class="nav-link active-link">Home</a>
-              <div class="circle"></div>
-            </li>
-            <li class="nav_list">
-              <a href="#about" class="nav-link">About</a>
-              <div class="circle"></div>
-            </li>
-            <li class="nav_list">
-              <a href="#Education" class="nav-link">Education</a>
-              <div class="circle"></div>
-            </li>
-            <li class="nav_list">
-              <a href="#projects" class="nav-link">Projects</a>
-              <div class="circle"></div>
-            </li>
-            <li class="nav_list">
-              <a href="#Experience" class="nav-link">Experience</a>
-              <div class="circle"></div>
-            </li>
-            <li class="nav_list">
-              <a href="#contact" class="nav-link">Contact</a>
-              <div class="circle"></div>
-            </li>
-          </ul>
-        </div>
-        <div class="nav-button">
-          <!-- <button class="btn">Download CV <i class="uil uil-file-alt"></i></button> -->
-        </div>
-        <div class="nav-menu-btn">
-          <i class="uil uil-bars" onclick="myMenuFunction()"></i>
-        </div>
-      </nav>
-
-      <!-- -------------- MAIN ---------------- -->
-      <main class="wrapper">
-        <!-- -------------- FEATURED BOX ---------------- -->
-        <section class="featured-box" id="home">
-          <div class="featured-text">
-            <div class="featured-text-card">
-              <span>Sanjeev Pandey</span>
-            </div>
-            <div class="featured-name">
-              <p>I'm a</p>
-              <span class="typedText"></span>
-            </div>
-            <div class="featured-text-info">
-              <p>
-                A frontend wizard from India, turning coffee into code and
-                pixels into perfection. Forever fixing that "one last bug" while
-                wondering if dark mode is the secret to life.
-              </p>
-            </div>
-            <div class="featured-text-btn">
-              <!-- <button class="btn blue-btn">Hire Me</button> -->
-              <a
-                style="text-decoration: none"
-                class="resumeBtn"
-                href="./assets/Resume/Sanjeev_Pandey_Resume.pdf"
-                target="_blank"
-              >
-                View Resume <i class="uil uil-file-alt"></i
-              ></a>
-            </div>
-            <div class="social_icons">
-              <div class="icon">
-                <a href="https://www.instagram.com/oyysanjeev/"
-                  ><i class="uil uil-instagram"></i
-                ></a>
-              </div>
-              <div class="icon">
-                <a href="https://www.linkedin.com/in/sanjeev-pandeyy/"
-                  ><i class="uil uil-linkedin"></i
-                ></a>
-              </div>
-              <div class="icon">
-                <a href="https://github.com/sanjeev467"
-                  ><i class="uil uil-github"></i
-                ></a>
-              </div>
-              <div class="icon">
-                <a href="https://github.com/sanjeev467"
-                  ><i class="uil uil-twitter"></i
-                ></a>
-              </div>
-            </div>
-          </div>
-          <div class="featured-image">
-            <div class="image">
-              <img src="assets/images/bglight.jpg" alt="avatar" />
-            </div>
-          </div>
-          <div class="scroll-icon-box">
-            <a href="#about" class="scroll-btn">
-              <i class="uil uil-mouse-alt"></i>
-              <p>Scroll Down</p>
-            </a>
-          </div>
-        </section>
-        <!-- -------------- ABOUT BOX ---------------- -->
-        <section class="section" id="about">
-          <div class="top-header">
-            <h1>About Me</h1>
-          </div>
-          <div class="row">
-            <div class="col">
-              <div class="about-info">
-                <h3>My introduction</h3>
-                <p>
-                  I am a proficient front-end web developer with exemplary
-                  expertise in creating dynamic and responsive web applications.
-                  Committed to staying at the forefront of technology trends to
-                  drive innovative development. Seeking opportunities to
-                  leverage technical skills and creativity in impactful
-                  projects. Skilled in Object-Oriented Programming and algorithm
-                  design, with a strong foundation in data structures and
-                  algorithms.
-                </p>
-                <div class="about-btn">
-                  <a
-                    style="text-decoration: none"
-                    class="resumeBtn"
-                    href="./assets/Resume/Sanjeev_Pandey_Resume.pdf"
-                    target="_blank"
-                  >
-                    View Resume <i class="uil uil-file-alt"></i
-                  ></a>
-                  <!-- <button class="btn">
-                    View Resume
-                    <i class="uil uil-import"></i>
-                  </button> -->
-                </div>
-              </div>
-            </div>
-            <div class="col">
-              <div class="about-info-skills">
-                <h3>Skills</h3>
-                <div class="skills-section">
-                  <div class="skill-category">
-                    <h5>Languages:</h5>
-                    <span class="skill-items">HTML</span>
-                    <span class="skill-items">CSS</span>
-                    <span class="skill-items">JavaScript</span>
-                    <span class="skill-items">Java</span>
-                    <span class="skill-items">C++</span>
-                    <span class="skill-items">SQL</span>
-                  </div>
-
-                  <div class="skill-category">
-                    <h5>Frameworks/Libraries:</h5>
-                    <span>React.js</span>
-                    <span class="skill-items">Redux</span>
-                    <span class="skill-items">Node.js</span>
-                    <span class="skill-items">Express.js</span>
-                    <span>Bootstrap</span>
-                    <span>TailwindCSS</span>
-                    <span class="skill-items">Material UI</span>
-                  </div>
-
-                  <div class="skill-category">
-                    <h5>Databases:</h5>
-                    <span class="skill-items">MySQL</span>
-                    <span class="skill-items">MongoDB</span>
-                  </div>
-                </div>
-              </div>
-              <!-- <div class="skills-box">
-                <div class="skills-header">
-                  <h3>TechStack</h3>
-                </div>
-                <div class="skills-list">
-                  <span>HTML</span>
-                  <span>CSS</span>
-                  <span>JavaScript</span>
-                  <span>React</span>
-                  <span>Bootstrap</span>
-                  <span>TailwindCSS</span>
-                  <span>Redux</span>
-                </div>
-              </div>
-              <div class="skills-box">
-                <div class="skills-header">
-                  <h3>Languages</h3>
-                </div>
-                <div class="skills-list">
-                  <span>Java</span>
-                  <span>C++</span>
-                  <span>SQL</span>
-                </div>
-              </div>
-              <div class="skills-box">
-                <div class="skills-header">
-                  <h3>Database</h3>
-                </div>
-                <div class="skills-list">
-                  <span>MySQL</span>
-                </div>
-              </div> -->
-            </div>
-          </div>
-        </section>
-
-        <!-- Education Section -->
-
-        <section id="Education" class="Education">
-          <div class="top-header">
-            <h1>Education</h1>
-          </div>
-          <div class="outer-class">
-            <div class="contents">
-              <div class="edu-box">
-                <h3>Bachelor Of Engineering In Information Technology</h3>
-                <h4>Zeal College Of Engineering And Research | SPPU</h4>
-                <p>2020-2024 | Pursuing</p>
-              </div>
-
-              <div class="edu-box">
-                <h3>HSC Science | Information Technology</h3>
-                <h4>St Andrews International School and Junior College</h4>
-                <p>2018-2020 | Completed</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- -------------- PROJECT BOX ---------------- -->
-
-        <section class="section work" id="projects">
-          <div class="top-header">
-            <h1>Recent Projects</h1>
-          </div>
-          <div class="box-container">
-            <!-- first project  -->
-
-            <div class="box tilt">
-              <img
-                draggable="false"
-                src="./assets/images/portfilioimg.png"
-                alt=""
-              />
-              <div class="content">
-                <div class="tag">
-                  <h3>Portfolio</h3>
-                </div>
-                <div class="desc">
-                  <p>
-                    Personal Portfolio Website. Don't Need Much Info About It,
-                    Just Scroll Down. You're Here Only!
-                  </p>
-                  <div class="btns">
-                    <a
-                      href="https://sanjeevpandey.vercel.app/"
-                      class="btn"
-                      target="_blank"
-                      ><i class="fas fa-eye"></i>View</a
-                    >
-                    <a
-                      href="https://github.com/sanjeev467/portfolio"
-                      class="btn"
-                      target="_blank"
-                    >
-                      <i class="fas fa-code"></i>Code
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- second project  -->
-
-            <div class="box tilt">
-              <img
-                draggable="false"
-                src="./assets/images/earthVoyager.png"
-                alt=""
-              />
-              <div class="content">
-                <div class="tag">
-                  <h3>Earth Voyager</h3>
-                </div>
-                <div class="desc">
-                  <p>
-                    A responsive multi-page website built with React, featuring
-                    dynamic routing and search filters, using Axios for
-                    real-time API integration.
-                  </p>
-                  <div class="btns">
-                    <a
-                      href="https://earthvoyager.vercel.app/"
-                      class="btn"
-                      target="_blank"
-                      ><i class="fas fa-eye"></i>View</a
-                    >
-                    <a
-                      href="https://github.com/sanjeev467/React-Website"
-                      class="btn"
-                      target="_blank"
-                    >
-                      <i class="fas fa-code"></i>Code
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- third project  -->
-
-            <div class="box tilt">
-              <img
-                draggable="false"
-                src="./assets/images/GoogleKeepProj3.png"
-                alt=""
-              />
-              <div class="content">
-                <div class="tag">
-                  <h3>Google Keep Clone</h3>
-                </div>
-                <div class="desc">
-                  <p>
-                    A Google Keep clone built using React and Material UI,
-                    designed to replicate the original app’s note-taking
-                    features and aesthetics.
-                  </p>
-                  <div class="btns">
-                    <a
-                      href="https://google-keep-flame.vercel.app/"
-                      class="btn"
-                      target="_blank"
-                      ><i class="fas fa-eye"></i>View</a
-                    >
-                    <a
-                      href="https://github.com/sanjeev467/google-keep-clone"
-                      class="btn"
-                      target="_blank"
-                    >
-                      <i class="fas fa-code"></i>Code
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!---------------- Work Experience ------------------>
-
-        <section id="Experience" class="WorkExp">
-          <div class="top-header">
-            <h1>Work Experience</h1>
-          </div>
-          <div class="outer-class">
-            <div class="contents">
-              <div class="edu-box">
-                <h3>Open InfoTech</h3>
-                <h4>Jr Web Developer</h4>
-                <p>October 2024 - Present</p>
-              </div>
-              <div class="edu-box">
-                <h3>Freelance</h3>
-                <h4>Self Employed</h4>
-                <p>May 2023 - August 2024</p>
-              </div>
-
-              <div class="edu-box">
-                <h3>Code Clause</h3>
-                <h4>Website Developer | Internship</h4>
-                <p>April 2023 - May 2023</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- -------------- CONTACT BOX ---------------- -->
-
-        <section class="section" id="contact">
-          <div class="top-header">
-            <h1>Get in touch</h1>
-            <span>Do you have a project in your mind, contact me here</span>
-          </div>
-          <div class="row">
-            <div class="col">
-              <div class="contact-info">
-                <h2>Contact Me <i class="uil uil-corner-right-down"></i></h2>
-                <p>
-                  <i class="uil uil-envelope"></i>
-                  <a href="mailto:sanjeevp.work@gmail.com"
-                    >sanjeevp.work@gmail.com</a
-                  >
-                </p>
-                <p><i class="uil uil-phone"></i> Tel: +91 8788261489</p>
-              </div>
-            </div>
-
-            <div class="outerbox">
-              <form
-                class="formspace"
-                id="contact-form"
-                onsubmit="sendMail()"
-                class="form-control"
-              >
-                <div class="inputsspace">
-                  <input
-                    type="text"
-                    class="inputspace"
-                    name="name"
-                    placeholder="Name"
-                  />
-                  <input
-                    type="text"
-                    class="inputspace"
-                    name="email"
-                    placeholder="Email"
-                  />
-                </div>
-                <div class="textspace">
-                  <textarea
-                    placeholder="Message"
-                    name="textarea"
-                    id=""
-                  ></textarea>
-                </div>
-                <div class="form-button">
-                  <button class="btn">
-                    Send <i class="uil uil-message"></i>
-                  </button>
-                </div>
-              </form>
-            </div>
-
-            <!-- <div class="col">
-              <form
-                id="contact-form"
-                onsubmit="sendMail()"
-                class="form-control"
-              >
-                <div class="form-inputs">
-                  <input
-                    type="text"
-                    class="input-field"
-                    name="name"
-                    placeholder="Name"
-                  />
-                  <input
-                    type="text"
-                    class="input-field"
-                    name="email"
-                    placeholder="Email"
-                  />
-                </div>
-                <div class="text-area">
-                  <textarea name="message" placeholder="Message"></textarea>
-                </div>
-                <div class="form-button">
-                  <button onclick="sendMail()" class="btn contactBtn">
-                    Send <i class="uil uil-message"></i>
-                  </button>
-                </div>
-              </form>
-            </div> -->
-          </div>
-        </section>
-      </main>
-
-      <!-- --------------- FOOTER --------------- -->
-      <footer>
-        <div class="top-footer">
-          <p>Sanjeev Pandey</p>
-        </div>
-        <!-- <div class="middle-footer">
-          <ul class="footer-menu">
-            <li class="footer_menu_list">
-              <a href="#home">Home</a>
-            </li>
-            <li class="footer_menu_list">
-              <a href="#about">About</a>
-            </li>
-            <li class="footer_menu_list">
-              <a href="#Education">Education</a>
-            </li>
-            <li class="footer_menu_list">
-              <a href="#projects">Projects</a>
-            </li>
-            <li class="footer_menu_list">
-              <a href="#Experience">Experience</a>
-            </li>
-            <li class="footer_menu_list">
-              <a href="#contact">Contact</a>
-            </li>
-          </ul>
-        </div> -->
-        <div class="footer-social-icons">
-          <div class="icon">
-            <a href="https://www.instagram.com/oyysanjeev/"
-              ><i class="uil uil-instagram"></i
-            ></a>
-          </div>
-          <div class="icon">
-            <a href="https://www.linkedin.com/in/sanjeev-pandeyy/"
-              ><i class="uil uil-linkedin"></i
-            ></a>
-          </div>
-          <!-- <div class="icon"><i class="uil uil-dribbble"></i></div> -->
-          <div class="icon">
-            <a href="https://github.com/sanjeev467"
-              ><i class="uil uil-github"></i
-            ></a>
-          </div>
-          <div class="icon">
-            <a href="https://github.com/sanjeev467"
-              ><i class="uil uil-twitter"></i
-            ></a>
-          </div>
-        </div>
-        <div class="bottom-footer">
-          <p>
-            Made with
-            <i class="fa-solid fa-heart fa-beat" style="color: red"></i> by
-            <span
-              ><a href="https://www.linkedin.com/in/sanjeev-pandeyy/"
-                >Sanjeev Pandey</a
-              ></span
-            >
-          </p>
-        </div>
-      </footer>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="nav">
+    <div class="nav-logo brand">
+      <a href="#home">
+        <img id="navLogo" src="./assets/images/logowebsite-removebg.png" alt="Sanjeev Pandey" />
+      </a>
+      <!-- <span>.</span> -->
     </div>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="./assets/Resume/Sanjeev_Pandey_Resume.pdf" download>Resume <span>↓</span></a>
+  </header>
 
-    <!-- ----- TYPING JS Link ----- -->
-    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <main>
+    <section id="home" class="hero">
+      <div class="eyebrow"><span class="dot"></span> FULL STACK DEVELOPER · PUNE, INDIA</div>
+      <div class="hero-grid">
+        <div>
+          <h1>I build <em>reliable</em><br>software products.</h1>
+          <p class="hero-copy">Full Stack Developer with 1.5+ years of experience building scalable web applications and
+            enterprise solutions with Angular, React, Node.js and TypeScript.</p>
+          <div class="actions">
+            <a class="button primary" href="#work">Explore my work <span>↗</span></a>
+            <a class="button ghost" href="assets/Resume/Sanjeev_Pandey_Resume.pdf" download>Download resume
+              <span>↓</span></a>
+          </div>
+        </div>
+        <div class="terminal">
+          <div class="terminal-top"><span></span><span></span><span></span><b>SANJEEV@DEV</b></div>
+          <div class="terminal-body">
+            <p><i>$</i> currently_building</p><strong>Enterprise PMS</strong>
+            <p><i>$</i> primary_stack</p>
+            <div class="stack"><span>Angular</span><span>TypeScript</span><span>Node.js</span><span>MongoDB</span></div>
+            <p><i>$</i> experience</p><strong>1.5+ years</strong>
+            <p><i>$</i> status</p><strong class="available">● Building & shipping</strong>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <!-- ----- SCROLL REVEAL JS Link----- -->
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- <section class="marquee" aria-label="Technologies">
+      <div>ANGULAR <span>·</span> TYPESCRIPT <span>·</span> NODE.JS <span>·</span> REACT <span>·</span> EXPRESS
+        <span>·</span> MONGODB <span>·</span> POSTGRESQL <span>·</span> REST APIs <span>·</span>
+      </div>
+    </section> -->
 
-    <!-- ----- MAIN JS ----- -->
-    <script src="assets/js/main.js"></script>
+    <section id="work" class="section work">
+      <div class="section-head"><span>01 / SELECTED WORK</span>
+        <h2>Things I've<br><em>built.</em></h2>
+      </div>
 
-    <!-- Email.js -->
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-  </body>
+      <article class="project featured-project">
+        <div class="project-number">01</div>
+        <div class="project-visual pms-visual">
+          <div class="browser">
+            <div class="browser-bar"><span></span><span></span><span></span><label>enterprise-pms / dashboard</label>
+            </div>
+            <div class="dashboard">
+              <aside><b>◆</b><i></i><i></i><i></i><i></i></aside>
+              <div class="dash-main">
+                <div class="dash-title">Property Overview <small>Aug 2026</small></div>
+                <div class="metric-row"><b>1,284 <small>Properties</small></b><b>₹8.4M
+                    <small>Collections</small></b><b>94.2% <small>Recovery</small></b></div>
+                <div class="chart">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">ENTERPRISE · ANGULAR · NODE.JS · MONGODB</div>
+          <h3>Enterprise Property<br>Management System</h3>
+          <p>Large-scale PMS covering Property, Licensee, Contract, Demand, Payment, Reports and Approval workflows. Led
+            the Angular 16 → 20 migration and built critical financial and integration workflows.</p>
+          <ul>
+            <li>Easebuzz payment gateway + webhooks</li>
+            <li>SAP synchronization across financial workflows</li>
+            <li>Complex billing, rent and payment allocation</li>
+          </ul>
+          <div class="project-links"><span>Professional Work</span><span>Angular 20 </span></div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project compact">
+          <div class="project-visual whatsapp">
+            <div class="wa-card"><b>Campaign Manager</b><small>Delivery overview</small>
+              <div class="wa-stat"><strong>18,492</strong><span>messages sent</span></div>
+              <div class="wa-bars"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">OPEN INFOTECH · REACT · NODE.JS</div>
+            <h3>WhatsApp / Facebook<br>Campaign Platform</h3>
+            <p>Campaign creation, automated messaging workflows and engagement tracking across delivery, seen, read and
+              replied states.</p>
+            <div class="project-links"><span>Professional Work</span><span>Real-time workflows </span></div>
+          </div>
+        </article>
+        <article class="project compact">
+          <div class="project-visual keep">
+            <div class="keep-app">
+              <div class="keep-nav">Keep <span>⌕</span></div>
+              <div class="notes"><b>Ideas</b>
+                <p>Reusable React components</p><b>Tasks</b>
+                <p>Archive · Undo · Delete</p><b>Today</b>
+                <p>Build something useful.</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">PERSONAL PROJECT · REACT · MATERIAL UI</div>
+            <h3>Google Keep<br>Clone</h3>
+            <p>Responsive notes application with create, delete, archive and undo functionality, built with reusable
+              React components.</p>
+            <div class="project-links"><a href="https://google-keep-flame.vercel.app/" class="btn" target="_blank"><i
+                  class="fas fa-eye"></i>Live demo ↗</a><a href="https://github.com/sanjeev467" target="_blank"
+                rel="noreferrer">GitHub ↗</a></div>
+          </div>
+        </article>
+        <article class="project compact">
+          <div class="project-visual yelp">
+            <div class="camp"><small>YELPCAMP</small><b>Find your<br>next escape.</b><span>EXPLORE CAMPGROUNDS →</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">PERSONAL PROJECT · NODE · EXPRESS · MONGODB</div>
+            <h3>YelpCamp<br>Web App</h3>
+            <p>Full-stack campground application with Passport authentication and protected CRUD operations for
+              campgrounds and reviews.</p>
+            <div class="project-links"><span>Full Stack</span><a href="https://github.com/sanjeev467" target="_blank"
+                rel="noreferrer">GitHub ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience">
+      <div class="section-head"><span>02 / EXPERIENCE</span>
+        <h2>Where I've<br><em>made an impact.</em></h2>
+      </div>
+      <div class="timeline">
+        <article class="job active">
+          <div class="job-date">NOV 2025 — PRESENT</div>
+          <div class="job-main">
+            <h3>Software Engineer <small>Appcart Systems Pvt. Ltd.</small></h3>
+            <p>Building and maintaining a large-scale Enterprise Property Management System with Angular, TypeScript,
+              Node.js, Express.js and MongoDB.</p>
+            <div class="tags"><span>Angular 20</span><span>Node.js</span><span>SAP</span><span>Easebuzz</span></div>
+          </div>
+          <div class="job-arrow">↗</div>
+        </article>
+        <article class="job">
+          <div class="job-date">SEP 2024 — OCT 2025</div>
+          <div class="job-main">
+            <h3>Full Stack Developer <small>Open Infotech Pvt. Ltd.</small></h3>
+            <p>Architected a workflow-driven real-time chatbot, published a reusable npm package that reduced client
+              onboarding time by 40%, and built campaign and subscription payment systems.</p>
+            <div class="tags"><span>React</span><span>Node.js</span><span>Stripe</span><span>npm</span></div>
+          </div>
+          <div class="job-arrow">↗</div>
+        </article>
+        <article class="job">
+          <div class="job-date">2023 — 2024</div>
+          <div class="job-main">
+            <h3>Freelance Developer <small>Self Employed</small></h3>
+            <p>Built web applications and delivered frontend development work for independent projects.</p>
+          </div>
+          <div class="job-arrow">↗</div>
+        </article>
+        <article class="job">
+          <div class="job-date">APR 2023 — MAY 2023</div>
+          <div class="job-main">
+            <h3>Website Developer Intern <small>Code Clause</small></h3>
+            <p>Worked on website development and practical frontend implementation.</p>
+          </div>
+          <div class="job-arrow">↗</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-head"><span>03 / ABOUT</span>
+        <h2>A developer who<br><em>likes solving things.</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a Full Stack Developer focused on turning business requirements into reliable software. I enjoy working
+            across the stack from thoughtful interfaces to APIs, integrations, data and the workflows that connect
+            them.</p>
+          <p>My recent work has involved enterprise systems, payment infrastructure, SAP integrations, real-time
+            communication and large Angular applications.</p>
+        </div>
+        <div class="skills">
+          <div><small>LANGUAGES</small>
+            <p>HTML · CSS · JavaScript · TypeScript · Java</p>
+          </div>
+          <div><small>FRONTEND</small>
+            <p>React.js · Angular · Redux · Material UI · TailwindCSS · SCSS</p>
+          </div>
+          <div><small>BACKEND</small>
+            <p>Node.js · Express.js · REST APIs</p>
+          </div>
+          <div><small>DATABASES</small>
+            <p>MySQL · MongoDB · PostgreSQL</p>
+          </div>
+        </div>
+      </div>
+      <div class="education"><span>EDUCATION</span>
+        <div>
+          <h3>Bachelor of Engineering — Information Technology</h3>
+          <p>Zeal College of Engineering & Research · 2022 — 2024 · CGPA 7.78</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact-inner">
+        <span>04 / CONTACT</span>
+        <h2>Have a product<br>worth <em>building?</em></h2>
+        <p>I'm open to conversations about software, products and opportunities where I can build useful things.</p>
+        <div class="contact-actions"><a class="button primary" href="mailto:sanjeevpandey467@gmail.com">Let's talk
+            ↗</a><button class="button ghost" id="copyEmail">Copy email <span>⧉</span></button></div>
+        <div class="socials"><a href="https://github.com/sanjeev467" target="_blank">GitHub ↗</a><a
+            href="https://www.linkedin.com/in/sanjeev-pandeyy/" target="_blank">LinkedIn ↗</a><a
+            href="mailto:sanjeevpandey467@gmail.com">Email ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><b></b><span>© 2026 Sanjeev Pandey</span><span>Built with ❤️</span></footer>
+  <script src="assets/js/main.js"></script>
+</body>
+
 </html>
