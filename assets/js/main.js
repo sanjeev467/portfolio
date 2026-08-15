@@ -34,3 +34,15 @@ const io = new IntersectionObserver(
   { threshold: 0.12 },
 );
 reveals.forEach((e) => io.observe(e));
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.querySelectorAll(".nav nav a");
+
+menuToggle.addEventListener("click", () => {
+  nav.classList.toggle("menu-open");
+});
+
+navLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("menu-open");
+  });
+});
